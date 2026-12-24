@@ -54,7 +54,7 @@ script = ExtResource("8_k4d0q")
 
 [node name="texture_vertex_blending" parent="." unique_id=1103821469 instance=ExtResource("1_x8ynk")]
 
-[node name="Plane" parent="texture_vertex_blending" index="0" unique_id=1478750270]
+[node name="Plane" parent="texture_vertex_blending" index="0" unique_id=119143211]
 surface_material_override/0 = SubResource("ShaderMaterial_pku14")
 
 [node name="PlayerController" type="CharacterBody3D" parent="." unique_id=1198752897]

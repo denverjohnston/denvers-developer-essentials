@@ -21,7 +21,7 @@ var pitch_input: float = 0.0
 
 @export_group("Settings")
 @export_subgroup("Sensitivity")
-@export var mouse_sensitivity: float = 0.1
+@export var mouse_sensitivity: float = 0.2
 @export var controller_sensitivity: float = 200.0
 @export_subgroup("Zoom")
 @export var current_mode: Mode
